@@ -9,6 +9,13 @@
 
 ---
 
+<img width="1465" height="778" alt="Screenshot 2027-01-01 at 11 45 15 PM" src="https://github.com/user-attachments/assets/97ee2834-4a0a-4af1-a322-f3f8f6a73fb2" />
+
+<img width="1458" height="833" alt="Screenshot 2027-01-01 at 11 46 03 PM" src="https://github.com/user-attachments/assets/d67f8599-5cdc-4543-8e0f-a5c43ab27c86" />
+
+<img width="1470" height="834" alt="Screenshot 2027-01-01 at 11 46 30 PM" src="https://github.com/user-attachments/assets/8b863535-5211-4d78-8df0-78bfb7d3c2a0" />
+
+
 ## 1. Project Overview
 
 ### 1.1 Name and purpose
@@ -265,3 +272,4 @@ Streamlit. (n.d.). *Streamlit documentation*. https://docs.streamlit.io/
 Python Software Foundation. (n.d.). *urllib.request — Extensible library for opening URLs*. https://docs.python.org/3/library/urllib.request.html
 
 **Attribution note:** Cite Our World in Data and consult the dataset repository for the applicable license and any third-party source terms when presenting or redistributing results.
+
